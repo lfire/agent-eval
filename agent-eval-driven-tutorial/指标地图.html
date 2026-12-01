@@ -85,7 +85,8 @@ body{margin:0;background:#f3f5fb;color:var(--ink);
 
 .bridge{display:grid;grid-template-columns:140px 1fr 1fr 1fr;gap:10px;align-items:center;margin:7px 0 6px}
 .bridge-in{grid-column:3;display:flex;align-items:center;justify-content:center;gap:9px;white-space:nowrap;color:#3d548f;font-size:12.8px;font-weight:700}
-.bridge .ar{color:#5c83de;font-size:19px;line-height:1}
+/* ︾ 字形在行盒内天然偏上约 5px，下移后与中间文字的视觉中心线对齐 */
+.bridge .ar{color:#5c83de;font-size:19px;line-height:1;transform:translateY(5px)}
 
 /* ===== footer ===== */
 .ft{display:grid;grid-template-columns:1.55fr 1fr 1fr;gap:12px;margin-top:10px}
